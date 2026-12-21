@@ -10,3 +10,4 @@ class BookTests(unittest.TestCase):
         self.assertEqual(response.status_code, 404)
         self.assertIn("book_id", client.get("/books/77").get_json())
         # Add a regression check here.
+        self.assertEqual(response.get_json()["book_id"], 99)
