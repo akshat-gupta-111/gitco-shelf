@@ -9,4 +9,4 @@ BOOKS = {1: "Little Women", 2: "Treasure Island"}
 def book(book_id):
     if book_id in BOOKS:
         return jsonify(title=BOOKS[book_id])
-    return jsonify(error="Book not found"), 404
+    return jsonify(error="Book not found", book_id=book_id), 404
